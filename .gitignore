@@ -1,0 +1,30 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+cpp/build/
+benchmarks/generated/
+
+# Only the compiled report and its figures are tracked
+report/*
+!report/report.pdf
+!report/figures/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.lof
+*.lot

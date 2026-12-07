@@ -1,0 +1,25 @@
+cmake_minimum_required(VERSION 3.16)
+project(examsched_cpp CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+# Release build by default, optimized with -O3 (/O2 on MSVC).
+if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
+  set(CMAKE_BUILD_TYPE Release CACHE STRING "Build type" FORCE)
+endif()
+if(MSVC)
+  set(CMAKE_CXX_FLAGS_RELEASE "/O2 /DNDEBUG")
+else()
+  set(CMAKE_CXX_FLAGS_RELEASE "-O3 -DNDEBUG")
+endif()
+
+foreach(solver backtracking tabu)
+  add_executable(${solver} ${solver}.cpp common.hpp)
+  if(MSVC)
+    target_compile_options(${solver} PRIVATE /W4)
+  else()
+    target_compile_options(${solver} PRIVATE -Wall -Wextra)
+  endif()
+endforeach()

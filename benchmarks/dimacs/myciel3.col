@@ -1,0 +1,22 @@
+c Mycielski graph, chromatic number 4
+p edge 11 20
+e 1 2
+e 1 4
+e 1 7
+e 1 9
+e 3 2
+e 3 5
+e 3 7
+e 3 10
+e 4 5
+e 4 10
+e 6 2
+e 6 4
+e 6 11
+e 7 11
+e 8 2
+e 8 5
+e 8 11
+e 9 5
+e 9 11
+e 10 11

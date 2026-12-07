@@ -1,0 +1,9 @@
+config,runs,finished,median_nodes,median_runtime_s,median_node_ratio,median_time_ratio
+full,21,21,242.0,0.0023,1.0,1.0
+bound_only,21,12,11418141.0,12.1082,9622.6,1027.3746
+no_branch_and_bound,21,21,242.0,0.0029,1.0,0.9793
+no_degree_tiebreak,21,21,552.0,0.0034,2.1854,1.3766
+no_forward_checking,21,21,293.0,0.0052,1.1096,1.6455
+no_mrv,21,21,628.0,0.0015,2.2,0.9643
+no_symmetry_breaking,21,19,1053.0,0.0077,1.0,1.2762
+with_ac3,21,21,194.0,0.0015,0.6892,0.8069
